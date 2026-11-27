@@ -1,0 +1,10 @@
+embeddings_file: "data/embeddings/embeddings.jsonl"
+collection_name: "my_collection"
+vector_size: 10
+distance: "Cosine"
+batch_size: 5
+recreate_collection: true
+qdrant_path: "data/qdrant_storage"
+output_dir: "data/vector_store"
+top_k: 3
+num_test_queries: 3

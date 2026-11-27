@@ -1,0 +1,13 @@
+{
+  "run_id": "26a27791-5577-43ae-87e1-52d29d9df3a2",
+  "timestamp": "2026-11-27T12:18:22.790906",
+  "config_used": "config/vector_store.yaml",
+  "vector_store": "Qdrant (local mode)",
+  "collection_name": "my_collection",
+  "total_input_embeddings": 14,
+  "loaded_points": 10,
+  "validation_summary": "10 valid, 4 invalid, 14 total",
+  "search_queries_count": 3,
+  "validation_file": "data/vector_store/validation.json",
+  "search_results_file": "data/vector_store/search_results.json"
+}

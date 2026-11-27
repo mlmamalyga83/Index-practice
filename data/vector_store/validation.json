@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-11-27T12:18:22.786685",
+  "total_input_embeddings": 14,
+  "valid_embeddings": 10,
+  "invalid_embeddings": 4,
+  "loaded_points": 10,
+  "collection_exists": true,
+  "vector_size_match": true,
+  "has_payload": true,
+  "payload_fields_present": [
+    "text",
+    "id",
+    "document_id",
+    "source",
+    "section",
+    "embedding_model",
+    "embedding_dimensions"
+  ],
+  "search_possible": true,
+  "errors": [
+    {
+      "line": 11,
+      "field": "пустой список embedding",
+      "issue": "пустой список embedding"
+    },
+    {
+      "line": 12,
+      "field": "дубликат id чанка 'chunk_001'",
+      "issue": "дубликат id чанка 'chunk_001'"
+    },
+    {
+      "line": 13,
+      "field": "размерность embedding 8 не совпадает с конфигом (10)",
+      "issue": "размерность embedding 8 не совпадает с конфигом (10)"
+    },
+    {
+      "line": 14,
+      "field": "отсутствует или пустое поле 'text'",
+      "issue": "отсутствует или пустое поле 'text'"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "query_id": "chunk_001",
+    "query_text": "Добрый день, как настроить двухфакторную аутентификацию в личном кабинете?",
+    "results": [
+      {
+        "id": "chunk_001",
+        "text": "Добрый день, как настроить двухфакторную аутентификацию в личном кабинете?",
+        "score": 1.0,
+        "metadata": {
+          "document_id": "doc_001",
+          "source": "data/raw/faq_auth.txt",
+          "section": "FAQ",
+          "id": "chunk_001",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "релевантен"
+      },
+      {
+        "id": "chunk_008",
+        "text": "Как отключить уведомления по электронной почте?",
+        "score": 0.5253,
+        "metadata": {
+          "document_id": "doc_005",
+          "source": "data/raw/notifications.txt",
+          "section": "Settings",
+          "id": "chunk_008",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "частично релевантен"
+      },
+      {
+        "id": "chunk_004",
+        "text": "Для восстановления пароля перейдите на страницу входа и нажмите Забыли пароль?",
+        "score": 0.4792,
+        "metadata": {
+          "document_id": "doc_002",
+          "source": "data/raw/password_reset.txt",
+          "section": "Instructions",
+          "id": "chunk_004",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "частично релевантен"
+      }
+    ]
+  },
+  {
+    "query_id": "chunk_002",
+    "query_text": "В личном кабинете перейдите в раздел Безопасность, выберите Двухфакторную аутентификацию.",
+    "results": [
+      {
+        "id": "chunk_002",
+        "text": "В личном кабинете перейдите в раздел Безопасность, выберите Двухфакторную аутентификацию.",
+        "score": 1.0,
+        "metadata": {
+          "document_id": "doc_001",
+          "source": "data/raw/faq_auth.txt",
+          "section": "FAQ",
+          "id": "chunk_002",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "релевантен"
+      },
+      {
+        "id": "chunk_010",
+        "text": "Исправление: письмо может попасть в папку Спам.",
+        "score": 0.6293,
+        "metadata": {
+          "document_id": "doc_005",
+          "source": "data/raw/notifications.txt",
+          "section": "Troubleshooting",
+          "id": "chunk_010",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "частично релевантен"
+      },
+      {
+        "id": "chunk_009",
+        "text": "Не приходит письмо с кодом подтверждения. Что делать?",
+        "score": 0.5595,
+        "metadata": {
+          "document_id": "doc_005",
+          "source": "data/raw/notifications.txt",
+          "section": "Troubleshooting",
+          "id": "chunk_009",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "частично релевантен"
+      }
+    ]
+  },
+  {
+    "query_id": "chunk_003",
+    "query_text": "Сброс пароля происходит через форму восстановления доступа.",
+    "results": [
+      {
+        "id": "chunk_003",
+        "text": "Сброс пароля происходит через форму восстановления доступа.",
+        "score": 1.0,
+        "metadata": {
+          "document_id": "doc_002",
+          "source": "data/raw/password_reset.txt",
+          "section": "Instructions",
+          "id": "chunk_003",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "релевантен"
+      },
+      {
+        "id": "chunk_010",
+        "text": "Исправление: письмо может попасть в папку Спам.",
+        "score": 0.7983,
+        "metadata": {
+          "document_id": "doc_005",
+          "source": "data/raw/notifications.txt",
+          "section": "Troubleshooting",
+          "id": "chunk_010",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "релевантен"
+      },
+      {
+        "id": "chunk_009",
+        "text": "Не приходит письмо с кодом подтверждения. Что делать?",
+        "score": 0.6344,
+        "metadata": {
+          "document_id": "doc_005",
+          "source": "data/raw/notifications.txt",
+          "section": "Troubleshooting",
+          "id": "chunk_009",
+          "embedding_model": "text-embedding-3-small",
+          "embedding_dimensions": 10
+        },
+        "relevance_verdict": "частично релевантен"
+      }
+    ]
+  }
+]
