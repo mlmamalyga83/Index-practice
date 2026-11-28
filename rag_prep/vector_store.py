@@ -103,10 +103,10 @@ def validate_embeddings_file(cfg: dict) -> tuple[list[EmbeddingRecord], Validati
 
     with open(path, "r", encoding="utf-8") as f:
         for line_no, line in enumerate(f, 1):
-            total_lines += 1
             line = line.strip()
             if not line:
                 continue
+            total_lines += 1
 
             try:
                 rec = json.loads(line)
@@ -193,7 +193,9 @@ def validate_embeddings_file(cfg: dict) -> tuple[list[EmbeddingRecord], Validati
 
                 if "embedding_dimensions" in meta:
                     dims = meta["embedding_dimensions"]
-                    if not isinstance(dims, int) or dims <= 0:
+                    if type(dims) is bool:
+                        errors.append("metadata.embedding_dimensions не может быть булевым значением")
+                    elif not isinstance(dims, int) or dims <= 0:
                         errors.append("metadata.embedding_dimensions должен быть положительным целым числом")
                     elif dims != vector_size:
                         errors.append(f"metadata.embedding_dimensions ({dims}) не совпадает с vector_size ({vector_size})")

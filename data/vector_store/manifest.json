@@ -1,6 +1,6 @@
 {
-  "run_id": "21b44265-11e5-41bf-a77f-7e923851625c",
-  "timestamp": "2026-11-28T10:43:41.075533",
+  "run_id": "b21a93f9-46a2-499d-a34a-40e180fb20b9",
+  "timestamp": "2026-11-28T10:45:20.733660",
   "config_used": "config/vector_store.yaml",
   "vector_store": "Qdrant (local mode)",
   "collection_name": "my_collection",
