@@ -8,10 +8,10 @@
         "text": "Добрый день, как настроить двухфакторную аутентификацию в личном кабинете?",
         "score": 1.0,
         "metadata": {
+          "id": "chunk_001",
           "document_id": "doc_001",
           "source": "data/raw/faq_auth.txt",
           "section": "FAQ",
-          "id": "chunk_001",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },
@@ -22,10 +22,10 @@
         "text": "Как отключить уведомления по электронной почте?",
         "score": 0.5253,
         "metadata": {
+          "id": "chunk_008",
           "document_id": "doc_005",
           "source": "data/raw/notifications.txt",
           "section": "Settings",
-          "id": "chunk_008",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },
@@ -36,10 +36,10 @@
         "text": "Для восстановления пароля перейдите на страницу входа и нажмите Забыли пароль?",
         "score": 0.4792,
         "metadata": {
+          "id": "chunk_004",
           "document_id": "doc_002",
           "source": "data/raw/password_reset.txt",
           "section": "Instructions",
-          "id": "chunk_004",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },
@@ -56,10 +56,10 @@
         "text": "В личном кабинете перейдите в раздел Безопасность, выберите Двухфакторную аутентификацию.",
         "score": 1.0,
         "metadata": {
+          "id": "chunk_002",
           "document_id": "doc_001",
           "source": "data/raw/faq_auth.txt",
           "section": "FAQ",
-          "id": "chunk_002",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },
@@ -70,10 +70,10 @@
         "text": "Исправление: письмо может попасть в папку Спам.",
         "score": 0.6293,
         "metadata": {
+          "id": "chunk_010",
           "document_id": "doc_005",
           "source": "data/raw/notifications.txt",
           "section": "Troubleshooting",
-          "id": "chunk_010",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },
@@ -84,10 +84,10 @@
         "text": "Не приходит письмо с кодом подтверждения. Что делать?",
         "score": 0.5595,
         "metadata": {
+          "id": "chunk_009",
           "document_id": "doc_005",
           "source": "data/raw/notifications.txt",
           "section": "Troubleshooting",
-          "id": "chunk_009",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },
@@ -104,10 +104,10 @@
         "text": "Сброс пароля происходит через форму восстановления доступа.",
         "score": 1.0,
         "metadata": {
+          "id": "chunk_003",
           "document_id": "doc_002",
           "source": "data/raw/password_reset.txt",
           "section": "Instructions",
-          "id": "chunk_003",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },
@@ -118,10 +118,10 @@
         "text": "Исправление: письмо может попасть в папку Спам.",
         "score": 0.7983,
         "metadata": {
+          "id": "chunk_010",
           "document_id": "doc_005",
           "source": "data/raw/notifications.txt",
           "section": "Troubleshooting",
-          "id": "chunk_010",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },
@@ -132,10 +132,10 @@
         "text": "Не приходит письмо с кодом подтверждения. Что делать?",
         "score": 0.6344,
         "metadata": {
+          "id": "chunk_009",
           "document_id": "doc_005",
           "source": "data/raw/notifications.txt",
           "section": "Troubleshooting",
-          "id": "chunk_009",
           "embedding_model": "text-embedding-3-small",
           "embedding_dimensions": 10
         },

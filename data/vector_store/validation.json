@@ -1,20 +1,15 @@
 {
-  "timestamp": "2026-11-27T12:18:22.786685",
-  "total_input_embeddings": 14,
+  "timestamp": "2026-11-28T10:43:41.069310",
+  "total_input_embeddings": 15,
   "valid_embeddings": 10,
-  "invalid_embeddings": 4,
+  "invalid_embeddings": 5,
   "loaded_points": 10,
   "collection_exists": true,
   "vector_size_match": true,
   "has_payload": true,
   "payload_fields_present": [
     "text",
-    "id",
-    "document_id",
-    "source",
-    "section",
-    "embedding_model",
-    "embedding_dimensions"
+    "metadata"
   ],
   "search_possible": true,
   "errors": [
@@ -35,6 +30,16 @@
     },
     {
       "line": 14,
+      "field": "embedding[0]",
+      "issue": "embedding[0]: булево значение (True/False) не допускается"
+    },
+    {
+      "line": 14,
+      "field": "нулевой вектор не допускается для метрики Cosine",
+      "issue": "нулевой вектор не допускается для метрики Cosine"
+    },
+    {
+      "line": 15,
       "field": "отсутствует или пустое поле 'text'",
       "issue": "отсутствует или пустое поле 'text'"
     }
